@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#map{
+    height:180vh;
+    z-index: 1;
+}
+#change{
+    position: fixed;
+    right: 0px;
+    top: 0px;
+    z-index: 9;
+}
